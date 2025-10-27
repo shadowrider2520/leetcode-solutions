@@ -1,0 +1,9 @@
+class Solution(object):
+    def titleToNumber(self, columnTitle):
+        result = 0
+        for c in columnTitle:
+            value = ord(c)-ord('A')+1
+            result = result*26+value
+        return result
+        
+        
